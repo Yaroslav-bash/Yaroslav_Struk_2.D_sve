@@ -1,0 +1,79 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    padding: 0;
+    margin: 0;
+}
+section{
+    padding: 40px 10%;
+}
+h1{
+    font-size: 50px;
+}
+h2{
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-decoration-thickness: 3px;
+}
+a{
+    color: white;
+}
+nav{
+    text-align: right;
+    display: flex;
+    display: inherit;
+    align-items: flex-end;
+    column-gap: 48px;
+}
+button{
+    background-color: orange;
+    color: white;
+    border: 2px solid orange;
+    padding: 10px 20px;
+    font-size: 15px;
+}
+.btnemp{
+    background: transparent;
+    color: orange;
+    border: 2px solid orange;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+}
+img{
+    width: 500px;
+    border-radius: 5%;
+    display: block;
+    margin-left: auto;
+    margin-right: 10;
+}
+hr{
+    border: none;
+    border-top: 1px solid gray;
+}
+.card{
+    padding: 20px;
+    margin: 10px 10px;
+    border-radius: 15px;
+    color: white;
+    width: 30%;
+    height: 200%;
+
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+label{
+    display: block;
+    margin-top: 15px;
+}
+input, textarea{
+    padding: 10px;
+    background-color: gray;
+    border: 1px solid #555555;
+    color: white;
+    box-sizing: border-box;
+}
